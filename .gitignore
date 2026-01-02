@@ -1,0 +1,39 @@
+# Generic patterns - safe for public repos
+# =========================================
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node (if scripts ever use it)
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
